@@ -1,5 +1,35 @@
 Advanced ATM App built with React: Fully interactive banking simulator with modular components, dynamic state management, input validation, and real-time transaction feedback. Sleek, user-friendly UI replacing old console prompts, showcasing modern frontend development skills.
 
+
+user data: [                         
+         {
+            "name" : "muks",
+            "accountNumber": "9999",
+            "pinNo" : "111",
+            "balance" : 250
+        },
+        {
+            "name" : "shelds",
+            "accountNumber": "8888",
+            "pinNo" : "222",
+            "balance" : 200
+        },
+        {
+            "name" : "pads",
+            "accountNumber": "7777",
+            "pinNo" : "333",
+            "balance" : 230
+        },
+        {
+            "name" : "gids",
+            "accountNumber": "6666",
+            "pinNo" : "444",
+            "balance" : 300
+        }
+
+]
+
+
 Author: Mulumba Mukendi
 Date: 25 December 2025
 
