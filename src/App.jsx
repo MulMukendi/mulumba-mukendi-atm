@@ -42,7 +42,6 @@ const accounts = [
                               <th>Name</th>
                               <th>Account</th>
                               <th>PIN</th>
-                              <th>Balance</th>
                             </tr>
                           </thead>
 
@@ -53,7 +52,6 @@ const accounts = [
                                 <td>{account.name}</td>
                                 <td>{account.accountNumber}</td>
                                 <td>{account.pinNo}</td>
-                                <td>R{account.balance}</td>
                               </tr>
                             ))}
                           </tbody>
